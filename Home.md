@@ -29,25 +29,12 @@ time is spent.
 
 see some usage [[examples]] for more details.
 
-== Releases ==
-
- * you can check out the current version with svn: {{{ svn co https://svn.id.ethz.ch/dprofpp_grapher/src dprofpp_grapher}}}
- * or download the 1.0.1 release tarball [download:3 dprofpp_grapher-1.0.1.tar.gz]
-
-You can also look at the [https://trac.id.ethz.ch/projects/dprofpp_grapher/downloads downloads section] for older releases.
-
-=== Install ===
+## Install
 
 In distribution directory run:
 
-{{{
     perl Makefile.PL
     make
     make install
-}}}
 
-or look at the [source:src/INSTALL INSTALL] file for details
-
-== See also ==
-
- * Freshmeat project page: http://freshmeat.net/projects/dprofpp_grapher
+or look at the [INSTALL](https://github.com/matteocorti/dprofpp_grapher/blob/master/src/INSTALL) file for details
