@@ -27,7 +27,7 @@ time is spent.
         --verbose,-v       increase verbosity
         --version,-V       prints version information
 
-see some usage Example examples for more details.
+see some usage [[examples]] for more details.
 
 == Releases ==
 
