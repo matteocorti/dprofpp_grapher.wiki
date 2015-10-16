@@ -32,6 +32,4 @@ produces
 
 with the following [PNG](http://en.wikipedia.org/wiki/PNG) image:
 
-
-
-[[Image(source:examples/update_vpp.tmon.png)]]
+![Example](https://github.com/matteocorti/dprofpp_grapher/blob/master/examples/update_vpp.tmon.png)
